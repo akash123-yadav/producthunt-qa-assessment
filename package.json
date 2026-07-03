@@ -1,0 +1,25 @@
+{
+  "name": "producthunt-quality-assessment",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "api": "bun test tests/api",
+    "e2e": "playwright test",
+    "e2e:headed": "playwright test --headed",
+    "e2e:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/bun": "latest",
+    "@types/node": "^26.1.0",
+    "playwright": "^1.61.1"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "graphql-request": "^7.4.0"
+  }
+}
